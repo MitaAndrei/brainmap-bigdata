@@ -1,0 +1,12 @@
+jupyterlab
+requests
+beautifulsoup4
+lxml
+pandas
+pyspark>=3.5,<4   # 3.5 merge cu Java 11 sau 17; 4.x cere Java 17+
+networkx>=3.0
+matplotlib
+seaborn
+scikit-learn
+unidecode
+pyarrow
